@@ -12,21 +12,24 @@ Requirements
 
 Install
 
-python3 -m pip install av opencv-python pygame
+1. python3 -m pip install av opencv-python pygame
 
 If needed, use a virtual environment:
 
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install av opencv-python pygame
+
+1. python3 -m venv .venv
+
+2. source .venv/bin/activate
+
+3. python -m pip install av opencv-python pygame
 
 Run
 
 Save the program as ascii_sync.py and run:
 
-cd ~/Downloads
+1. cd ~/Downloads
 
-python3 ascii_sync.py
+2. python3 ascii_sync.py
 
 Choose the Bad Apple video in the file picker. 
 
