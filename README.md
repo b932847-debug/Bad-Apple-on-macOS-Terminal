@@ -44,5 +44,6 @@ Notes
 • This is an experimental terminal player, not a full media player.
 • The Terminal cursor is hidden during playback and restored afterward.
 
-Bad Apple in the files above.
+
+
 README_VIDEO visual tutorial above.
