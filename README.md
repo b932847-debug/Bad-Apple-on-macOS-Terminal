@@ -28,9 +28,7 @@ cd ~/Downloads
 
 python3 ascii_sync.py
 
-Choose your video in the file picker. Alternatively, pass a path:
-
-python3 ascii_sync.py "/path/to/video.mp4"
+Choose the Bad Apple video in the file picker. 
 
 What it does
 
