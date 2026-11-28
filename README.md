@@ -1,4 +1,4 @@
-# Bad-Apple-on-macOS-Terminal
+# Bad Apple on a macOS Terminal! - Complete Guide
 Make Bad Apple on a macOS Terminal!
 ASCII Video + Original Audio (macOS)
 
