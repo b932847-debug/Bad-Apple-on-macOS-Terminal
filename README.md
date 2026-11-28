@@ -23,7 +23,9 @@ python -m pip install av opencv-python pygame
 Run
 
 Save the program as ascii_sync.py and run:
+
 cd ~/Downloads
+
 python3 ascii_sync.py
 
 Choose your video in the file picker. Alternatively, pass a path:
