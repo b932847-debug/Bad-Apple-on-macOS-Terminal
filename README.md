@@ -50,6 +50,3 @@ Program
 
 See ascii_sync.py.
 
-License
-
-Choose a license before publishing. No license is provided by default.
